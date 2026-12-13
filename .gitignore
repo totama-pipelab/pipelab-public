@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local configuration and secrets
+.env
+
+# Claude Code context: personal, never published from this public repository
+.claude/
+CLAUDE.md

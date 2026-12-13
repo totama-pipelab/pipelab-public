@@ -1,0 +1,2 @@
+# Force LF everywhere: scripts and Dockerfile also run on Linux runners and containers.
+* text=auto eol=lf

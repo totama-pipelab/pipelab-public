@@ -1,0 +1,21 @@
+# Tool configuration only. Dependencies live in requirements*.txt on purpose
+# (naive baseline of the lab, migrated to a locked project in module 8).
+
+[tool.pyright]
+include = ["app", "tests"]
+typeCheckingMode = "strict"
+venvPath = "."
+venv = ".venv"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "N", "S", "ANN"]
+
+[tool.ruff.lint.per-file-ignores]
+# assert is the pytest idiom.
+"tests/**" = ["S101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
