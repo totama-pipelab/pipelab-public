@@ -1,3 +1,16 @@
-# The dev team reviews the application code.
+# CODEOWNERS
 
-/app/ @totama-pipelab/lab-devs
+## Default owner for everything (the last matching line wins, so specifics go below)
+
+*                    @totama-pipelab/lab-devs
+
+## Build and delivery: CI, container, dependencies
+
+/.github/            @totama-pipelab/lab-platform
+/Dockerfile          @totama-pipelab/lab-platform
+/requirements*.txt   @totama-pipelab/lab-platform
+/pyproject.toml      @totama-pipelab/lab-platform
+
+## Who owns what: changing this file changes who must review
+
+/.github/CODEOWNERS  @totama-pipelab/lab-security
