@@ -40,6 +40,8 @@ curl localhost:8000/health   # {"status":"ok"}
 
 ## Tests
 
+To run tests:
+
 ```sh
 sh scripts/check.sh   # lint, format check, strict type check, tests
 ```
