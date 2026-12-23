@@ -1,4 +1,4 @@
 # Runtime dependencies. Deliberately naive (lab baseline): direct dependencies are
 # pinned, transitive ones are not, and there are no hashes. Hardened in module 8.
 fastapi==0.168.0
-uvicorn[standard]==0.56.0
+uvicorn[standard]==0.58.0
